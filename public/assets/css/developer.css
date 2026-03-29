@@ -1,0 +1,115 @@
+/* --- DEVELOPER SIGNATURE BADGE --- */
+.dev-signature {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    direction: ltr; /* Always LTR to keep it neat */
+}
+
+/* Base Badge */
+.dev-badge {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--rose-gold);
+    color: var(--charcoal);
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    cursor: default;
+    transition: all 0.3s ease;
+}
+
+.dev-icon {
+    font-size: 1.2rem;
+}
+
+.dev-badge:hover {
+    box-shadow: 0 6px 20px rgba(183, 110, 121, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Social Links Wrapper */
+.dev-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: absolute;
+    bottom: 100%;
+    left: 15px;
+    margin-bottom: 10px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Show Socials on hover of the whole signature container */
+.dev-signature:hover .dev-socials {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dev-social-link {
+    width: 35px;
+    height: 35px;
+    background: #fff;
+    border: 1px solid var(--light-rose);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--charcoal);
+    text-decoration: none;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.dev-social-link.linkedin:hover {
+    background: #0077b5;
+    color: #fff;
+    border-color: #0077b5;
+}
+
+.dev-social-link.facebook:hover {
+    background: #1877f2;
+    color: #fff;
+    border-color: #1877f2;
+}
+
+.dev-social-link.whatsapp:hover {
+    background: #25d366;
+    color: #fff;
+    border-color: #25d366;
+}
+
+/* Responsive adjust for mobile */
+@media (max-width: 768px) {
+    .dev-signature {
+        bottom: 15px;
+        left: 15px;
+    }
+    
+    .dev-badge {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .dev-icon {
+        font-size: 1.1rem;
+    }
+}

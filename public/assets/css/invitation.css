@@ -1,0 +1,300 @@
+/* --- HERO SECTION --- */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    top: -5%;
+    left: -5%;
+    width: 110%;
+    height: 110%;
+    background: radial-gradient(circle at center, var(--pearl) 0%, var(--soft-blush) 70%, var(--light-rose) 100%);
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.3);
+    z-index: 1;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    padding: 3rem;
+    background: var(--glass-bg);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    max-width: 800px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+    direction: ltr;
+}
+
+html[dir="rtl"] .hero-text {
+    direction: rtl;
+}
+
+.bismillah,
+.quran-verse {
+    font-family: 'Amiri', serif;
+    color: var(--dusty-rose);
+    margin-bottom: 2rem;
+    font-size: 1.4rem;
+}
+
+.quran-verse {
+    font-size: 1.6rem;
+    line-height: 1.8;
+}
+
+.couple-names {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.couple-names .name {
+    font-size: 5rem;
+    color: var(--charcoal);
+}
+
+.ampersand {
+    font-family: 'Alex Brush', cursive;
+    font-size: 4rem;
+    color: var(--rose-gold);
+}
+
+.hero-subtitle {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    color: var(--charcoal);
+}
+
+/* --- EVENTS SECTION --- */
+.events-section {
+    padding: 100px 0;
+    position: relative;
+}
+
+.event-card {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.event-date,
+.event-time,
+.event-venue {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    color: var(--text-dark);
+}
+
+.event-venue {
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.venue-icon {
+    font-size: 1.5rem;
+    margin-right: 5px;
+}
+
+.map-container {
+    width: 100%;
+    margin-top: 2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid var(--pearl);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.map-container:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(183, 110, 121, 0.2);
+}
+
+.map-container iframe {
+    pointer-events: none;
+}
+
+.map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+/* --- COUNTDOWN --- */
+.countdown-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.timer-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    padding: 0;
+}
+
+.time-box span {
+    font-size: 2.5rem;
+    font-family: 'Amiri', serif;
+    color: var(--charcoal);
+    line-height: 1;
+}
+
+.time-box p {
+    font-size: 0.9rem;
+    color: var(--dusty-rose);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+/* --- RSVP --- */
+.rsvp-section {
+    padding: 80px 0;
+}
+
+.rsvp-card {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.rsvp-note {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: var(--text-dark);
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid var(--light-rose);
+    border-radius: 8px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--charcoal);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: var(--rose-gold);
+}
+
+.success-msg {
+    margin-top: 1.5rem;
+    color: var(--rose-gold);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* --- OUTRO --- */
+.outro-section {
+    padding: 100px 0 50px 0;
+}
+
+.outro-text {
+    font-size: 1.5rem;
+    color: var(--dusty-rose);
+    margin-bottom: 1rem;
+}
+
+.outro-names {
+    font-size: 5rem;
+    color: var(--charcoal);
+}
+
+/* --- CANVAS --- */
+#petals-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+
+    .intro-names,
+    .couple-names .name,
+    .outro-names {
+        font-size: 3.5rem;
+    }
+
+    .ampersand {
+        font-size: 2.5rem;
+    }
+
+    .hero-text {
+        padding: 1.5rem;
+        width: 95%;
+    }
+
+    .bismillah {
+        font-size: 1.2rem;
+    }
+
+    .quran-verse {
+        font-size: 1.3rem;
+    }
+
+    .timer-wrapper {
+        gap: 0.8rem;
+    }
+
+    .time-box {
+        width: 80px;
+        height: 80px;
+    }
+
+    .time-box span {
+        font-size: 1.8rem;
+    }
+
+    .card-glass {
+        padding: 1.5rem;
+    }
+}

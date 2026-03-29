@@ -1,0 +1,137 @@
+/* --- CSS VARIABLES: ETHEREAL ROSE GOLD THEME --- */
+:root {
+    --pearl: #FDFDFD;
+    --soft-blush: #FAF0E6;
+    --rose-gold: #B76E79;
+    --light-rose: #E0BFB8;
+    --dusty-rose: #C07C88;
+    --champagne: #F7E7CE;
+    --charcoal: #4A4A4A;
+    --text-dark: #333333;
+    --glass-bg: rgba(255, 255, 255, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.8);
+}
+
+/* --- RESET & BASIC SETUP --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--soft-blush);
+    color: var(--charcoal);
+    font-family: 'Cormorant Garamond', serif;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 400;
+}
+
+.arabic-name {
+    font-family: 'Amiri', serif;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* --- LANGUAGE TOGGLE --- */
+.lang-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10000;
+    padding: 8px 16px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--rose-gold);
+    color: var(--charcoal);
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+[dir="rtl"] .lang-btn {
+    right: auto;
+    left: 20px;
+}
+
+.lang-btn:hover {
+    background: var(--rose-gold);
+    color: var(--pearl);
+}
+
+/* --- GLASSMORPHISM CARDS --- */
+.card-glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 32px rgba(183, 110, 121, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-glass:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(183, 110, 121, 0.2);
+}
+
+/* --- TYPOGRAPHY & BUTTONS --- */
+.section-title {
+    font-family: 'Alex Brush', cursive;
+    font-size: 4rem;
+    color: var(--charcoal);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.luxury-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 1rem 2.5rem;
+    background: linear-gradient(135deg, var(--dusty-rose), var(--rose-gold));
+    color: var(--pearl);
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-transform: uppercase;
+}
+
+.luxury-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(183, 110, 121, 0.4);
+}
+
+/* --- SCROLL ANIMATIONS --- */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.scroll-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
